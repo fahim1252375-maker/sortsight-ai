@@ -1,0 +1,27 @@
+services:
+  - type: web
+    name: sortsight-ai-live
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerContext: .
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/v1/health
+    autoDeployTrigger: commit
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: "3000"
+      - key: APP_URL
+        value: https://sortsight-ai-live.onrender.com
+      - key: DATABASE_PATH
+        value: /app/data/sortsight.db
+      - key: SEED_DEMO_DATA
+        value: "false"
+      - key: PLC_GATEWAY_MODE
+        value: simulator
+      - key: JWT_SECRET
+        generateValue: true
+      - key: ENCRYPTION_KEY
+        generateValue: true
