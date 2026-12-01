@@ -14,7 +14,7 @@ services:
       - key: PORT
         value: "3000"
       - key: APP_URL
-        value: https://sortsight-ai-live.onrender.com
+        value: https://sortsight-ai-live-b0rk.onrender.com
       - key: DATABASE_PATH
         value: /app/data/sortsight.db
       - key: SEED_DEMO_DATA
