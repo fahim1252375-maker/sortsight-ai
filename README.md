@@ -15,6 +15,8 @@
 
 **See Waste Differently. Recover More. Waste Less.**
 
+> **Arbiter Hacks V1 — Theme Track pack:** [Waste problem, impact-measurement plan, timed demo outline, and final checklist](./docs/ARBITER_HACKS_V1_SUBMISSION.md).
+
 SortSight AI is an international, multi-tenant waste sorting, material recovery, contamination analysis, hazardous waste escalation, smart sorting automation, human-in-the-loop quality assurance, and digital twin simulation SaaS platform engineered for Material Recovery Facilities (MRFs), municipal operators, industrial recyclers, and packaging recovery organizations.
 
 ---
